@@ -44,6 +44,8 @@
 
 | Proje | Teknoloji | Açıklama |
 | :--- | :--- | :--- |
+| [**KodAtlas (Full-Stack Eğitim Platformu)**](https://github.com/aliyekucukcirik/KodAtlas-Yazilim-Egitim-Platformu) | React 19, TypeScript, Tailwind, Express/SQLite, Flutter | 69 kavram, 10 canlı görsel simülasyon, canlı JS çalıştırıcı ve REST API içeren eğitim platformu |
+| [**LingoMeet (WebRTC Toplantı)**](https://github.com/aliyekucukcirik/lingomeet) | Flutter, WebRTC, Cloud Firestore | 9 dilde canlı çeviri, altyazı ve seslendirmeli görüntülü toplantı uygulaması |
 | [**Yarım Kalan Yarınlar 3D**](https://github.com/aliyekucukcirik/yarim-kalan-yarinlar-3d) | Three.js, Tailwind CSS, WebGL | İnteraktif 3D partikül sistemi ve anma deneyimi ([Canlı Demo](https://yarim-kalan-yarinlar-3d.vercel.app/)) |
 | [**Ferhat Spor (Bilişim Sergisi)**](https://github.com/aliyekucukcirik/ferhatSpor1) | Bootstrap 5, JavaScript, CSS3 | Çok sayfalı futbol analiz, maç arşivi ve mağaza platformu |
 | [**Akademisyen Portföyü**](https://github.com/aliyekucukcirik/ileriCssFinalProjects) | Bootstrap 5, Responsive UI | Çok sayfalı akademik ve atölye portföy sitesi ([Canlı Demo](https://portfolyo-sitesi-ten.vercel.app)) |
