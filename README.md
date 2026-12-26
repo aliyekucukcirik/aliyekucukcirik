@@ -45,6 +45,6 @@
 | Proje | Teknoloji | Açıklama |
 | :--- | :--- | :--- |
 | [**Yarım Kalan Yarınlar 3D**](https://github.com/aliyekucukcirik/yarim-kalan-yarinlar-3d) | Three.js, Tailwind CSS, WebGL | İnteraktif 3D partikül sistemi ve anma deneyimi ([Canlı Demo](https://yarim-kalan-yarinlar-3d.vercel.app/)) |
-| [**Ferhat Spor (Bilişim Sergisi)**](https://github.com/aliyekucukcirik/ferhatSpor) | Bootstrap 5, JavaScript, CSS3 | Çok sayfalı futbol analiz, maç arşivi ve mağaza platformu |
+| [**Ferhat Spor (Bilişim Sergisi)**](https://github.com/aliyekucukcirik/ferhatSpor1) | Bootstrap 5, JavaScript, CSS3 | Çok sayfalı futbol analiz, maç arşivi ve mağaza platformu |
 | [**Akademisyen Portföyü**](https://github.com/aliyekucukcirik/ileriCssFinalProjects) | Bootstrap 5, Responsive UI | Çok sayfalı akademik ve atölye portföy sitesi ([Canlı Demo](https://portfolyo-sitesi-ten.vercel.app)) |
 | [**LexiExam (Kelime Öğrenme)**](https://github.com/aliyekucukcirik/kelimeOgrenme) | Flutter, Dart, REST API | YDT/YÖKDİL/YDS için 3D kartlı, API entegrasyonlu akıllı kelime uygulaması |
